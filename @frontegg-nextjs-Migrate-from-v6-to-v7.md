@@ -1,6 +1,6 @@
 ### Summary
 
-In this release, we've introduced several breaking changes that might impact your existing code.
+In @frontegg/next v7 release, we've introduced several breaking changes that might impact your existing code.
 Please review the changes outlined below and update your code accordingly to ensure compatibility with the new version.
 
 ### Changes
